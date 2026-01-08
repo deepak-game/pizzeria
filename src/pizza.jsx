@@ -5,6 +5,7 @@ function MainContent() {
     <div
       style={{
         padding: "10px",
+        border: "2px solid green",
         gap: "10px",
         display: "grid",
         gridTemplateColumns: "repeat(auto-fit, minmax(250px,1fr))",
