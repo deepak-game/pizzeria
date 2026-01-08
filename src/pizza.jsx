@@ -4,7 +4,6 @@ function MainContent() {
   return (
     <div
       style={{
-        border: "2px solid red",
         padding: "10px",
         gap: "10px",
         display: "grid",
